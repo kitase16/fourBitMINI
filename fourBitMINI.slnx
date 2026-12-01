@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="fourBitMINI.vcxproj" Id="42e58baa-15b3-419f-ab86-5aed650b2d7d" />
+</Solution>
