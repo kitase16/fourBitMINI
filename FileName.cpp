@@ -3,15 +3,16 @@
 #include <map>
 #include <functional>
 #include <string>
+#include <vector>
 
 struct Bit4;
 
 typedef std::map<std::uint8_t, std::function<Bit4(const Bit4&, const Bit4&)>> FM;;
-
+typedef std::vector<std::vector<std::function<Bit4(const Bit4&, const Bit4&)>>> Pins;;
 
 struct Bit4 {
 	std::uint8_t Val = 0;
-	FM Map;
+	Pins Pins;
 	const int MAXBITS = 4;
 	
 
@@ -23,15 +24,12 @@ struct Bit4 {
 		this->Cut();
 	}
 
-
 	Bit4 Cut() {
 		Bit4 temp;
 		temp.Val = 0x10 - 1;;
 		temp.Val = Val & temp.Val;
 		return temp;
 	}
-
-
 
 };
 
